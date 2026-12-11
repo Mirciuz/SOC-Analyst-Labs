@@ -18,6 +18,13 @@ My objective is to develop the technical and analytical skills required for a SO
 
 [View my TryHackMe profile](https://tryhackme.com/p/mirciuz14)
 
+## SOC Analyst Interview Labs
+
+Tier 1 scenarios I use to practise for SOC interviews. Each lab includes synthetic logs, runnable KQL and a sample handoff to Tier 2.
+
+- [Suspicious Sign-in Triage with KQL](labs/suspicious-sign-ins-kql.md) · Identify suspicious sign-in patterns and reconstruct the timeline.
+- [Phishing Triage with KQL](labs/phishing-triage-kql.md) · Correlate email deliveries and link clicks, then assess whether to escalate.
+
 ## Featured investigations
 
 | Investigation | Focus | Tools |
@@ -51,8 +58,6 @@ My objective is to develop the technical and analytical skills required for a SO
 
 ### SIEM and alert triage
 
-- [Phishing Triage with KQL](labs/phishing-triage-kql.md)
-- [Suspicious Sign-in Triage with KQL](labs/suspicious-sign-ins-kql.md)
 - [Alert Triage with Splunk](labs/alert-triage-with-splunk.md)
 - [Benign — Splunk Investigation](labs/benign-splunk-investigation.md)
 - [Incident Handling with Splunk](labs/incident-handling-with-splunk.md)
