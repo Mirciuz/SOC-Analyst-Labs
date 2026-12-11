@@ -1,38 +1,93 @@
-# 🛡️ SOC-Analyst-Labs
+# SOC Analyst Labs | Mirko Bracciante
 
-Welcome to my professional laboratory repository. This collection documents my hands-on experience in **Security Operations**, focusing on incident response lifecycles, SIEM triage, and network forensics. 
+**Security Operations · Incident Response · Threat Hunting · Digital Forensics**
 
-I am dedicated to bridging the gap between theory and practice, continuously refining my technical skills to excel in a professional **SOC Analyst** role.
+## About this portfolio
 
----
+A collection of hands-on cybersecurity lab reports and investigation notes focused on Security Operations. This portfolio documents my practical learning in alert triage, log correlation, incident investigation, endpoint threat detection and network forensics.
 
-## 🛠 Technical Toolkit
+My objective is to develop the technical and analytical skills required for a SOC Analyst role through practical security simulations and evidence-based investigations.
 
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **SIEM** | Splunk, ELK Stack |
-| **Network Analysis** | Wireshark, TCPDump |
-| **Threat Hunting** | Log Analysis, Artifact Investigation |
-| **Frameworks** | MITRE ATT&CK, Cyber Kill Chain |
+## Training and achievements
 
----
+| Achievement | Status |
+| --- | --- |
+| TryHackMe — SOC Level 1 Learning Path | Completed · November 2026 |
+| TryHackMe global ranking | Top 2% (last reported) |
+| CompTIA Security+ | In preparation |
 
-## 📈 Professional Roadmap
+[View my TryHackMe profile](https://tryhackme.com/p/mirciuz14)
 
-*   **Certification:** Currently preparing for **CompTIA Security+**.
-*   **Practice:** Actively solving complex labs with a current ranking in the **Top 3% on TryHackMe**.
-*   **Objective:** Leveraging hands-on simulations to build a career in Cyber Defense.
+## Featured investigations
 
----
+| Investigation | Focus | Tools |
+| --- | --- | --- |
+| [Boogeyman 1 — Phishing to DNS Exfiltration](labs/boogeyman-1-incident-investigation.md) | Phishing, C2 and DNS exfiltration | Thunderbird, lnkparse, jq, TShark, Wireshark |
+| [Boogeyman 2 — Phishing and Memory Forensics](labs/boogeyman-2-investigation.md) | Malicious VBA, process analysis and memory forensics | olevba, Volatility 3, Python, strings |
+| [Boogeyman 3 — Windows Incident Investigation](labs/boogeyman-3-investigation.md) | Privilege escalation, credential access and lateral movement | Kibana, KQL, Sysmon, PowerShell logs |
+| [Tempest — Windows Compromise](labs/tempest-investigation.md) | Endpoint and network evidence correlation | Sysmon, EvtxECmd, Timeline Explorer, Wireshark, Brim, CyberChef |
+| [Shadow Trace](labs/shadow-trace.md) | Evidence gathering, timeline analysis and incident response | SIEM, CLI utilities |
 
-## 📂 Lab Projects & Index
+## Technical toolkit
 
-<a href="./labs" target="_blank">👉 View My Lab Index & Projects</a>
+| Category | Tools and technologies |
+| --- | --- |
+| SIEM and log analysis | Splunk, ELK Stack, Kibana, KQL |
+| Network analysis | Wireshark, tcpdump, TShark, Zeek, Brim |
+| Endpoint analysis | Windows Event Logs, Sysmon, PowerShell logs |
+| Digital forensics | Volatility 3, EvtxECmd, Timeline Explorer |
+| Artefact analysis | olevba, lnkparse, CyberChef, Thunderbird, Python, Linux CLI |
+| Security frameworks | MITRE ATT&CK, Cyber Kill Chain |
 
----
+## Lab index
 
-## 📬 Connect with me
+### Incident response and digital forensics
 
-<a href="https://www.linkedin.com/in/mirko-bracciante-33584a315/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+- [Boogeyman 1](labs/boogeyman-1-incident-investigation.md)
+- [Boogeyman 2](labs/boogeyman-2-investigation.md)
+- [Boogeyman 3](labs/boogeyman-3-investigation.md)
+- [Tempest](labs/tempest-investigation.md)
+- [Shadow Trace](labs/shadow-trace.md)
+
+### SIEM and alert triage
+
+- [Alert Triage with Splunk](labs/alert-triage-with-splunk.md)
+- [Benign — Splunk Investigation](labs/benign-splunk-investigation.md)
+- [Incident Handling with Splunk](labs/incident-handling-with-splunk.md)
+- [Log Analysis with SIEM](labs/log-analysis-with-siem.md)
+- [Splunk Investigation](labs/splunk-investigation%281%29.md)
+
+### Network analysis and threat hunting
+
+- [Brim — Network Threat Hunting](labs/brim-network-threat-hunting.md)
+- [TShark — The Basics](labs/tshark-the-basics.md)
+- [Zeek — Network Traffic Analysis and Detection](labs/zeek-network-traffic-analysis.md)
+
+### Endpoint threat detection
+
+- [Windows Internals](labs/windows-internals.md)
+- [Windows Threat Detection 1](labs/windows-threat-detection-1.md)
+- [Windows Threat Detection 2](labs/Windows%20Threat%20Detection%202.md)
+- [Windows Threat Detection 3](labs/Windows%20Threat%20Detection%20.md)
+- [Linux Threat Detection 1](labs/linux-threat-detection-1.md)
+- [Linux Threat Detection 2](labs/linux-threat-detection-2.md)
+- [Linux Threat Detection 3](labs/linux-threat-detection-3.md)
+
+### Cyber threat intelligence
+
+- [Introduction to Threat Intelligence](labs/intro-to-threat-intel.md)
+- [File and Hash Threat Intelligence](labs/file-and-hash-threat-intel.md)
+- [IP and Domain Threat Intelligence](labs/ip-and-domain-threat-intel.md)
+
+## Professional development
+
+- Continuing hands-on cybersecurity training through TryHackMe.
+- Developing practical skills for a career in cyber defence.
+
+## Scope
+
+These reports document educational lab investigations and simulated security incidents, rather than production incident response experience.
+
+## Connect
+
+[LinkedIn — Mirko Bracciante](https://www.linkedin.com/in/mirko-bracciante-33584a315/) | [GitHub — Mirciuz](https://github.com/Mirciuz)
