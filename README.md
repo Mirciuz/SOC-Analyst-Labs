@@ -52,6 +52,7 @@ My objective is to develop the technical and analytical skills required for a SO
 ### SIEM and alert triage
 
 - [Phishing Triage with KQL](labs/phishing-triage-kql.md)
+- [Suspicious Sign-in Triage with KQL](labs/suspicious-sign-ins-kql.md)
 - [Alert Triage with Splunk](labs/alert-triage-with-splunk.md)
 - [Benign — Splunk Investigation](labs/benign-splunk-investigation.md)
 - [Incident Handling with Splunk](labs/incident-handling-with-splunk.md)
